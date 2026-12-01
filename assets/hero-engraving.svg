@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="skyGlow" cx="0.72" cy="0.28" r="0.9">
+      <stop offset="0" stop-color="#4a3517" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#2e2110" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#17110a" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(38)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#caa25c" stroke-width="0.7" opacity="0.34"/>
+    </pattern>
+    <pattern id="hatchSteep" width="5" height="5" patternTransform="rotate(64)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#caa25c" stroke-width="0.6" opacity="0.3"/>
+    </pattern>
+    <pattern id="hatchFlat" width="8" height="8" patternTransform="rotate(8)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#caa25c" stroke-width="0.6" opacity="0.26"/>
+    </pattern>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.85">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d0904" stop-opacity="0.85"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#17110a"/>
+  <rect width="1600" height="1000" fill="url(#skyGlow)"/>
+
+  <!-- engraved sunburst -->
+  <g stroke="#d9b06a" stroke-width="0.9" opacity="0.5">
+    <line x1="1140" y1="255" x2="1600" y2="70"/>
+    <line x1="1140" y1="255" x2="1620" y2="180"/>
+    <line x1="1140" y1="255" x2="1640" y2="290"/>
+    <line x1="1140" y1="255" x2="1560" y2="30"/>
+    <line x1="1140" y1="255" x2="1420" y2="0"/>
+    <line x1="1140" y1="255" x2="1240" y2="-20"/>
+    <line x1="1140" y1="255" x2="1040" y2="-10"/>
+    <line x1="1140" y1="255" x2="880" y2="60"/>
+    <line x1="1140" y1="255" x2="700" y2="170"/>
+    <line x1="1140" y1="255" x2="560" y2="280"/>
+    <line x1="1140" y1="255" x2="430" y2="395"/>
+    <line x1="1140" y1="255" x2="520" y2="120"/>
+    <line x1="1140" y1="255" x2="1620" y2="400"/>
+    <line x1="1140" y1="255" x2="1560" y2="490"/>
+    <line x1="1140" y1="255" x2="1470" y2="560"/>
+  </g>
+  <g fill="none" stroke="#d9b06a" opacity="0.55">
+    <circle cx="1140" cy="255" r="46" stroke-width="1.6"/>
+    <circle cx="1140" cy="255" r="60" stroke-width="0.8"/>
+    <circle cx="1140" cy="255" r="76" stroke-width="0.5" opacity="0.6"/>
+  </g>
+
+  <!-- engraved clouds -->
+  <g fill="url(#hatch)" stroke="#caa25c" stroke-width="1">
+    <path d="M180 150 q60 -55 140 -40 q40 -60 130 -45 q80 -30 150 15 q90 -10 120 45 q70 5 90 50 q-80 30 -170 20 q-120 25 -230 5 q-130 15 -230 -50z" opacity="0.9"/>
+    <path d="M900 130 q55 -45 125 -32 q35 -48 105 -35 q65 -20 120 12 q70 -5 95 35 q55 4 70 40 q-65 24 -140 15 q-95 20 -185 4 q-105 12 -190 -39z" opacity="0.85"/>
+    <path d="M380 300 q45 -35 100 -25 q30 -38 85 -26 q52 -14 95 10 q55 -3 75 28 q44 3 56 32 q-52 18 -112 12 q-76 15 -148 2 q-84 9 -151 -33z" opacity="0.7"/>
+  </g>
+
+  <!-- far mountain ridge -->
+  <g>
+    <path d="M0 470 L120 400 L230 455 L340 372 L470 458 L580 392 L700 465 L830 380 L950 458 L1080 400 L1210 470 L1330 410 L1470 480 L1600 420 L1600 560 L0 560 Z" fill="#241a0d"/>
+    <path d="M0 470 L120 400 L230 455 L340 372 L470 458 L580 392 L700 465 L830 380 L950 458 L1080 400 L1210 470 L1330 410 L1470 480 L1600 420 L1600 560 L0 560 Z" fill="url(#hatchFlat)" opacity="0.8"/>
+    <path d="M340 372 L360 396 L332 398 Z M830 380 L852 402 L820 406 Z M120 400 L140 422 L112 424 Z" fill="#e8cf9a" opacity="0.5"/>
+    <path d="M0 470 L120 400 L230 455 L340 372 L470 458 L580 392 L700 465 L830 380 L950 458 L1080 400 L1210 470 L1330 410 L1470 480 L1600 420" fill="none" stroke="#caa25c" stroke-width="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- mid ridge -->
+  <g>
+    <path d="M0 620 L90 520 L200 596 L330 490 L470 600 L620 500 L760 606 L900 505 L1040 604 L1180 512 L1320 610 L1450 530 L1600 618 L1600 720 L0 720 Z" fill="#1d150a"/>
+    <path d="M0 620 L90 520 L200 596 L330 490 L470 600 L620 500 L760 606 L900 505 L1040 604 L1180 512 L1320 610 L1450 530 L1600 618 L1600 720 L0 720 Z" fill="url(#hatchSteep)" opacity="0.9"/>
+    <path d="M330 490 L560 660 L330 660 Z M900 505 L1140 680 L900 680 Z" fill="url(#hatch)" opacity="0.5"/>
+    <path d="M0 620 L90 520 L200 596 L330 490 L470 600 L620 500 L760 606 L900 505 L1040 604 L1180 512 L1320 610 L1450 530 L1600 618" fill="none" stroke="#caa25c" stroke-width="1.3" opacity="0.5"/>
+  </g>
+
+  <!-- birds -->
+  <g fill="none" stroke="#caa25c" stroke-width="1.4" opacity="0.6">
+    <path d="M760 330 q10 -12 20 0 q10 -12 20 0"/>
+    <path d="M810 305 q8 -10 16 0 q8 -10 16 0"/>
+    <path d="M700 295 q7 -9 14 0 q7 -9 14 0"/>
+  </g>
+
+  <!-- near ground -->
+  <path d="M0 1000 L0 760 Q160 700 320 740 Q470 690 640 745 Q820 700 1000 750 Q1200 705 1400 755 Q1520 720 1600 745 L1600 1000 Z" fill="#150f07"/>
+  <path d="M0 1000 L0 760 Q160 700 320 740 Q470 690 640 745 Q820 700 1000 750 Q1200 705 1400 755 Q1520 720 1600 745 L1600 1000 Z" fill="url(#hatchFlat)" opacity="0.7"/>
+  <path d="M0 760 Q160 700 320 740 Q470 690 640 745 Q820 700 1000 750 Q1200 705 1400 755 Q1520 720 1600 745" fill="none" stroke="#caa25c" stroke-width="1.1" opacity="0.4"/>
+
+  <!-- rocky outcrop -->
+  <g>
+    <path d="M330 1000 L390 850 Q420 820 460 838 L500 790 Q540 760 585 796 L640 760 L700 812 L740 1000 Z" fill="#100b05"/>
+    <path d="M390 850 Q420 820 460 838 L500 790 Q540 760 585 796 L640 760 L700 812 L690 1000 L470 1000 Z" fill="url(#hatch)" opacity="0.75"/>
+    <path d="M330 1000 L390 850 Q420 820 460 838 L500 790 Q540 760 585 796 L640 760 L700 812 L740 1000" fill="none" stroke="#caa25c" stroke-width="1.2" opacity="0.5"/>
+    <path d="M470 1000 L500 880 L520 1000 M585 1000 L600 900 L640 1000" stroke="#caa25c" stroke-width="0.8" fill="none" opacity="0.35"/>
+  </g>
+
+  <!-- seated sage figure -->
+  <g fill="#0b0703">
+    <circle cx="522" cy="756" r="17"/>
+    <path d="M522 770 q34 4 40 42 q6 34 -8 62 q-32 14 -66 2 q-14 -30 -6 -64 q8 -38 40 -42z"/>
+    <path d="M540 786 q26 -18 48 -6 q10 8 2 16 q-20 6 -40 2z"/>
+  </g>
+  <path d="M486 880 q36 10 74 2" fill="none" stroke="#caa25c" stroke-width="0.9" opacity="0.4"/>
+
+  <!-- small crowd silhouettes at base -->
+  <g fill="#0b0703">
+    <g transform="translate(320,946)">
+      <circle cx="0" cy="-16" r="9"/><path d="M0 -8 q16 2 18 24 q1 12 -4 22 l-28 0 q-5 -12 -4 -24 q2 -20 18 -22z"/>
+    </g>
+    <g transform="translate(820,952)">
+      <circle cx="0" cy="-14" r="8"/><path d="M0 -7 q14 2 16 22 q1 11 -4 20 l-24 0 q-5 -11 -4 -22 q2 -18 16 -20z"/>
+    </g>
+    <g transform="translate(876,962)">
+      <circle cx="0" cy="-11" r="6.5"/><path d="M0 -5 q11 2 13 18 q1 9 -3 16 l-20 0 q-4 -9 -3 -17 q2 -15 13 -17z"/>
+    </g>
+    <g transform="translate(1070,956)">
+      <circle cx="0" cy="-13" r="7.5"/><path d="M0 -6 q13 2 15 20 q1 10 -3 18 l-24 0 q-4 -10 -3 -19 q2 -17 15 -19z"/>
+    </g>
+  </g>
+
+  <rect width="1600" height="1000" fill="url(#vignette)"/>
+</svg>

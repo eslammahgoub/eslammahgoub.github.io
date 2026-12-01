@@ -1,51 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-        <meta charset="utf-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
-        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-		
-		<!-- Description -->
-		<meta name="author" content="Eslam Mahgoub"/>
-		<meta name="description" content="Eslam Developer, thinker, maker."/>
-		<meta name="keywords"  content="eslam,mahgoub,eslam mahgoub,esso,portfolio,ui,developer,experience,angular,freelance,interface,flutter"/>
-		<meta name="Resource-type" content="Document"/>
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-  
-		<!-- Title -->
-		<title>Eslam Mahgoub</title>
-
-		<!-- Twitter -->
-		<meta name="twitter:card" content="summary">
-		<meta name="twitter:title" content="Eslam mahgoub">
-        <meta name="twitter:description" content="Developer, thinker, maker.">
-        <meta name="twitter:url" content="https://eslammahgoub.github.io">
-        <meta name="twitter:image" content="https://eslammahgoub.github.io/img/thumbnail.jpg">
-		
-		<!-- CSS -->
-		<link href="css/style.css" rel="stylesheet" type="text/css">
-		
-    </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eslam Ibrahim — Where Magic Meets Engineering</title>
+  <meta name="description" content="Portfolio of Eslam Ibrahim, Senior Software Engineer. Immersive digital experiences blending modern technology with timeless inspiration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
 <body>
-<div class="maxwidth">
-	<div class="logo animate">Eslam Mahgoub</div>
-	<h1 class="animate delaytitle">Write code that makes a difference</h1>	
-</div>	
-<div class="maxwidth content animate delaycontent">
-	<p class="large">
-Hi, I’m Eslam. I'm a multi-talented human with over 10+ years of experience in various programming disciplines.
-	</p>
-	<p>	
-You can also call me a front-end developer, an experienced developer. I prefer to keep learning, continue challenging myself, and do interesting things that matter. My abundant energy fuels me in the pursuit of many interests, hobbies, areas of study, and artistic endeavors. I’m a fast learner, able to pick up new skills and juggle different projects and roles with relative ease.</p>
-	<p>
-I like to develop expertise in a number of areas over the course of my life and career. I currently work full-time commitment at <a href="https://www.sonova.com/en" target="_blank" class="company-name">Sonova</a>. Outside of my commitments, I work with a select freelance client base. Please feel free to reach out to me by any means of communication.
-	</p>
-	<div class="contact-list">
-		<a class="contact" href="mailto:eslam.mahgoub@gmail.com">eslam.mahgoub@gmail.com</a>
-		<div class="contact"><a href="https://github.com/eslammahgoub" target="_blank">GitHub</a></div>
-		<div class="contact"><a href="https://www.linkedin.com/in/eslammahgoub" target="blank">Linkedin</a></div>
-	</div>	
-</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 2 L18.6 12.2 L29 16 L18.6 19.8 L16 30 L13.4 19.8 L3 16 L13.4 12.2 Z" fill="currentColor"/>
+        <circle cx="16" cy="16" r="2.4" fill="#1d160e"/>
+      </svg>
+      <span class="brand-name">eslamibrahim.dev</span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="#projects">Projects</a><span class="nav-sep" aria-hidden="true">✦</span>
+      <a href="#about">About Me</a><span class="nav-sep" aria-hidden="true">✦</span>
+      <a href="#experience">Experience</a><span class="nav-sep" aria-hidden="true">✦</span>
+      <a href="#notes">Notes</a><span class="nav-sep" aria-hidden="true">✦</span>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-right">
+      <p class="availability"><span class="dot" aria-hidden="true"></span>Available for new opportunities</p>
+    </div>
+
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-bg" src="assets/hero-engraving.svg" alt="" aria-hidden="true" />
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="corner corner-tl" aria-hidden="true"></div>
+      <div class="corner corner-tr" aria-hidden="true"></div>
+      <div class="corner corner-bl" aria-hidden="true"></div>
+      <div class="corner corner-br" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="eyebrow">Senior Software Engineer</p>
+        <h1 class="hero-name">Eslam Ibrahim</h1>
+        <p class="hero-tagline">Where magic meets engineering.</p>
+        <p class="hero-lede">
+          I build immersive digital experiences, blending modern technology
+          with timeless inspiration.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#projects">Explore My Projects <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#about">About Me <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#projects" aria-label="Scroll to projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l8 8 8-8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </a>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-head reveal">
+        <h2 class="section-title">Selected Projects</h2>
+        <img class="divider" src="assets/divider.svg" alt="" aria-hidden="true" />
+      </div>
+
+      <article class="project reveal" id="about">
+        <div class="project-media">
+          <div class="frame">
+            <img src="assets/project-apprentice.svg" alt="Engraved illustration of an apprentice studying a glowing tome in a library" />
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="project-number">01.</span>
+          <h3 class="project-title">The Magician's Apprentice</h3>
+          <p class="project-desc">
+            An interactive story experience inspired by a timeless tale,
+            built with modern web technologies.
+          </p>
+          <a class="project-link" href="#">View Project <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="project project-flip reveal">
+        <div class="project-media">
+          <div class="frame">
+            <img src="assets/project-unity.svg" alt="Engraved illustration of a rider on horseback leading an army across a plain" />
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="project-number">02.</span>
+          <h3 class="project-title">Unstoppable Unity</h3>
+          <p class="project-desc">
+            A cinematic experience celebrating Saladin's legacy, built with
+            modern web technologies.
+          </p>
+          <a class="project-link" href="#">View Project <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <svg class="brand-mark footer-mark" viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 2 L18.6 12.2 L29 16 L18.6 19.8 L16 30 L13.4 19.8 L3 16 L13.4 12.2 Z" fill="currentColor"/>
+      <circle cx="16" cy="16" r="2.4" fill="#17110a"/>
+    </svg>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#projects">Projects</a>
+      <a href="#about">About Me</a>
+      <a href="#experience">Experience</a>
+      <a href="#notes">Notes</a>
+      <a href="mailto:hello@eslamibrahim.dev">Contact</a>
+    </nav>
+    <p class="footer-note">© <span id="year"></span> Eslam Ibrahim · Where magic meets engineering.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
-

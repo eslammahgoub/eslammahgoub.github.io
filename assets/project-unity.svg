@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <pattern id="eh1" width="6" height="6" patternTransform="rotate(38)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#6b4f2a" stroke-width="0.7" opacity="0.4"/>
+    </pattern>
+    <pattern id="eh2" width="5" height="5" patternTransform="rotate(65)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#6b4f2a" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="480" fill="#e7d9b9"/>
+
+  <!-- engraved sun -->
+  <g stroke="#8a6a34" stroke-width="1.2" opacity="0.7">
+    <line x1="470" y1="150" x2="620" y2="60"/><line x1="470" y1="150" x2="632" y2="120"/>
+    <line x1="470" y1="150" x2="640" y2="180"/><line x1="470" y1="150" x2="580" y2="20"/>
+    <line x1="470" y1="150" x2="470" y2="10"/><line x1="470" y1="150" x2="360" y2="40"/>
+    <line x1="470" y1="150" x2="320" y2="110"/><line x1="470" y1="150" x2="290" y2="190"/>
+    <line x1="470" y1="150" x2="330" y2="230"/>
+  </g>
+  <g fill="none" stroke="#4a3520" stroke-width="2">
+    <circle cx="470" cy="150" r="42"/>
+    <circle cx="470" cy="150" r="54" stroke-width="1" opacity="0.7"/>
+  </g>
+  <path d="M470 108 A42 42 0 0 1 512 150 L470 150 Z" fill="url(#eh1)" stroke="#4a3520" stroke-width="1.4"/>
+
+  <!-- clouds -->
+  <g fill="url(#eh1)" stroke="#4a3520" stroke-width="1.4">
+    <path d="M60 110 q40 -34 96 -24 q28 -36 84 -26 q52 -14 88 12 q48 -2 66 26 q-46 18 -98 12 q-66 16 -128 2 q-70 8 -108 -2z" opacity="0.9"/>
+    <path d="M250 220 q30 -24 72 -18 q22 -26 62 -18 q40 -10 66 10 q36 -1 48 20 q-34 13 -72 9 q-50 12 -96 1 q-52 6 -80 -4z" opacity="0.75"/>
+  </g>
+
+  <!-- distant hills -->
+  <path d="M0 300 L70 258 L140 296 L220 250 L300 298 L380 260 L460 300 L540 266 L640 302 L640 330 L0 330 Z" fill="#cdbb93" stroke="#4a3520" stroke-width="1.6"/>
+  <path d="M0 300 L70 258 L140 296 L220 250 L300 298 L380 260 L460 300 L540 266 L640 302 L640 330 L0 330 Z" fill="url(#eh2)" opacity="0.8"/>
+
+  <!-- distant army with banners -->
+  <g fill="#3a2a16">
+    <g transform="translate(120,318)"><rect x="-1" y="-58" width="2" height="58"/><path d="M1 -58 l22 6 -22 6z"/><circle cx="0" cy="8" r="5"/><path d="M0 12 q9 2 10 16 q0 8 -3 14 l-14 0 q-3 -8 -3 -15 q1 -13 10 -15z"/></g>
+    <g transform="translate(165,322)"><circle cx="0" cy="4" r="5"/><path d="M0 8 q9 2 10 16 q0 8 -3 14 l-14 0 q-3 -8 -3 -15 q1 -13 10 -15z"/></g>
+    <g transform="translate(205,320)"><rect x="-1" y="-50" width="2" height="50"/><path d="M1 -50 l18 5 -18 5z"/><circle cx="0" cy="6" r="5"/><path d="M0 10 q9 2 10 16 q0 8 -3 14 l-14 0 q-3 -8 -3 -15 q1 -13 10 -15z"/></g>
+    <g transform="translate(248,324)"><circle cx="0" cy="4" r="5"/><path d="M0 8 q9 2 10 16 q0 8 -3 14 l-14 0 q-3 -8 -3 -15 q1 -13 10 -15z"/></g>
+    <g transform="translate(288,322)"><circle cx="0" cy="4" r="5"/><path d="M0 8 q9 2 10 16 q0 8 -3 14 l-14 0 q-3 -8 -3 -15 q1 -13 10 -15z"/></g>
+    <g transform="translate(520,320)"><rect x="-1" y="-54" width="2" height="54"/><path d="M1 -54 l20 5 -20 5z"/><circle cx="0" cy="6" r="5"/><path d="M0 10 q9 2 10 16 q0 8 -3 14 l-14 0 q-3 -8 -3 -15 q1 -13 10 -15z"/></g>
+    <g transform="translate(560,324)"><circle cx="0" cy="4" r="5"/><path d="M0 8 q9 2 10 16 q0 8 -3 14 l-14 0 q-3 -8 -3 -15 q1 -13 10 -15z"/></g>
+  </g>
+
+  <!-- plain -->
+  <path d="M0 330 L640 330 L640 480 L0 480 Z" fill="#ddcba2"/>
+  <path d="M0 330 L640 330 L640 480 L0 480 Z" fill="url(#eh1)" opacity="0.55"/>
+  <line x1="0" y1="330" x2="640" y2="330" stroke="#4a3520" stroke-width="1.8"/>
+
+  <!-- rider on horseback -->
+  <g fill="#2e2013">
+    <path d="M258 386 q10 -22 34 -24 l64 -4 q22 0 34 14 l16 16 q8 8 4 18 l-10 34 -12 0 4 -30 -10 -8 -96 4 -12 26 -6 8 -12 0 8 -30 q-8 -14 -6 -24z"/>
+    <path d="M270 402 q-20 -6 -32 8 l-24 4 q-8 2 -6 10 l10 4 26 -4 22 -10z"/>
+    <path d="M352 380 q-2 -24 -20 -30 l-14 -4 2 -8 16 6 q20 8 24 34z"/>
+    <rect x="306" y="328" width="8" height="26" rx="3"/>
+    <path d="M310 330 q6 -18 20 -22 l2 8 q-10 4 -14 16z"/>
+    <circle cx="332" cy="300" r="9"/>
+    <path d="M332 308 q14 2 16 20 q1 10 -4 18 l-26 0 q-4 -10 -3 -19 q2 -16 17 -19z"/>
+    <path d="M344 314 q14 -6 22 2 q4 6 -4 8 q-12 0 -18 -4z"/>
+    <path d="M406 402 l14 34 -14 0 -12 -32z M290 412 l10 26 -12 0 -10 -24z"/>
+  </g>
+  <path d="M312 336 q16 -8 30 -2" stroke="#e7d9b9" stroke-width="1.6" fill="none" opacity="0.6"/>
+
+  <!-- dust strokes -->
+  <g stroke="#8a6a34" stroke-width="1" fill="none" opacity="0.5">
+    <path d="M240 430 q30 -6 60 0 M420 436 q26 -6 52 0 M200 446 q40 -8 80 0"/>
+  </g>
+
+  <rect width="640" height="480" fill="none" stroke="#4a3520" stroke-width="0"/>
+</svg>
